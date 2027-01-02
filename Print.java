@@ -8,5 +8,6 @@ public class Print {
         //Because we used println().
         //So the cursor moves to the next line.
         //It will print the next statement in the different lines.
+        //Written by Srinu
     }
 }
