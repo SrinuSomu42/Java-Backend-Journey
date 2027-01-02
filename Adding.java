@@ -5,5 +5,6 @@ public class Adding {
     num += 2;
     System.out.println(num);
     //The number will be incremented by 2
+    //We can use not only +=, we use -=, *=, /=, %=.
 }
 }
